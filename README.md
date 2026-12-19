@@ -6,6 +6,7 @@ I build retrieval systems that connect LLMs to enterprise knowledge and backend 
 
 ## Selected projects
 
+- [RAG Release Gate](https://github.com/Mamanthkondapalli/rag-release-gate) — An offline CI check for retrieval and citation regressions. [Try the Release Lab](https://mamanthkondapalli.github.io/#release-lab) to see how Recall@3 can stay flat even when the answer cites the wrong source.
 - [RAG Document Chatbot](https://github.com/Mamanthkondapalli/rag-document-chatbot) — Question answering over PDFs and text using LangChain, local sentence-transformer embeddings, and ChromaDB.
 - [Predictive Healthcare Analytics Platform](https://github.com/Mamanthkondapalli/healthcare-risk-platform) — Chronic disease risk modeling on public health data, with a Flask dashboard for exploring contributing factors.
 - [Dynamic Inventory Forecasting and Optimization](https://github.com/Mamanthkondapalli/inventory-forecasting-optimization) — Prophet forecasts linked to inventory planning through SQL and Streamlit.
