@@ -1,27 +1,35 @@
 # Mamanth Kondapalli
 
-**AI Engineer | Generative AI, LLMs, and RAG | Cincinnati, Ohio**
+**Forward Deployed Engineer | Agentic AI, RAG & Enterprise Integrations | Cincinnati, Ohio**
 
-I build retrieval systems that connect LLMs to enterprise knowledge and backend services that keep them running. My work spans document ingestion, vector search, distributed inference, and model monitoring.
+I take machine learning, RAG, and tool-using agents from prototype to production. I work directly with customer teams to scope problems, define success metrics, connect AI to existing business systems, and own deployment, scaling, and monitoring on AWS and GCP.
+
+[Explore my portfolio](https://mamanthkondapalli.github.io/)
 
 ## Selected projects
 
-- [RAG Release Gate](https://github.com/Mamanthkondapalli/rag-release-gate) — An offline CI check for retrieval and citation regressions. [Try the Release Lab](https://mamanthkondapalli.github.io/#release-lab) to see how Recall@3 can stay flat even when the answer cites the wrong source.
-- [RAG Document Chatbot](https://github.com/Mamanthkondapalli/rag-document-chatbot) — Question answering over PDFs and text using LangChain, local sentence-transformer embeddings, and ChromaDB.
-- [Predictive Healthcare Analytics Platform](https://github.com/Mamanthkondapalli/healthcare-risk-platform) — Chronic disease risk modeling on public health data, with a Flask dashboard for exploring contributing factors.
-- [Dynamic Inventory Forecasting and Optimization](https://github.com/Mamanthkondapalli/inventory-forecasting-optimization) — Prophet forecasts linked to inventory planning through SQL and Streamlit.
+- [RAG Release Gate](https://github.com/Mamanthkondapalli/rag-release-gate) — A Python/GitHub Actions release check for retrieval, citation, and abstention regressions on labeled queries. [Try the Release Lab](https://mamanthkondapalli.github.io/#release-lab).
+- [RAG Document Chatbot](https://github.com/Mamanthkondapalli/rag-document-chatbot) — PDF and text question answering with LangChain, local Hugging Face embeddings, ChromaDB, GPT-4o-mini, and FastAPI.
+- [Skin Analysis App](https://github.com/Mamanthkondapalli/skin-analysis-app) — An Expo portfolio prototype with on-device computer vision in TypeScript, traceable rules-based recommendations, and a 59-test suite. Not a medical application.
+
+**Additional projects:** [Predictive Healthcare Analytics](https://github.com/Mamanthkondapalli/healthcare-risk-platform) · [Inventory Forecasting and Optimization](https://github.com/Mamanthkondapalli/inventory-forecasting-optimization)
 
 ## Experience
 
-- **AI Engineer, Scale AI** · September 2025–Present. Enterprise RAG, asynchronous Python and Go services, and distributed model serving on Kubernetes.
-- **Machine Learning Engineer, Kanerika** · February 2022–June 2024. Predictive modeling, Spark and Kafka data pipelines, FastAPI model serving, and MLflow experiment tracking.
+**Forward Deployed Engineer, Scale AI** · September 2025–Present · USA  
+Customer-facing engineering across five enterprise deployments, including RAG over knowledge bases of 100,000+ documents and a LangGraph support-triage workflow integrated with Salesforce and ServiceNow. The workflow cut median ticket handling time by about 35% in the first two months after rollout. On one deployment, prompt caching and model routing reduced monthly LLM token spend by about 40%, with answer quality held steady in regression evaluations. I also build integrations, secure APIs, and customer demos, and monitor models in production.
 
-## Stack
+**AI Engineer, Kanerika** · February 2022–June 2024 · India  
+Client-facing predictive modeling and data engineering with Python, TensorFlow, PyTorch, scikit-learn, Spark, and Kafka. Served models using FastAPI and supported releases with MLflow, Docker, SageMaker, and CI/CD.
 
-**AI:** PyTorch, TensorFlow, LangChain, LangGraph, LlamaIndex, Milvus, Pinecone  
-**Systems:** Python, Go, C++, FastAPI, gRPC, Kafka, Redis  
-**MLOps:** AWS, GCP, Docker, Kubernetes, Ray Serve, vLLM, MLflow, Prometheus
+## Technical focus
 
-**Education:** MEng in Computer Science, University of Cincinnati (2026) · BTech in Computer Science, CVR College of Engineering (2024)
+- **Languages & product:** Python, TypeScript, JavaScript, Go, SQL, React, Next.js, Node.js
+- **Agents & RAG:** OpenAI and Claude APIs, LangChain, LangGraph, LlamaIndex, MCP, Milvus, Pinecone, pgvector, RAGAS, LangSmith
+- **Integrations & security:** FastAPI, REST, gRPC, Kafka, Redis, PostgreSQL, Salesforce and ServiceNow APIs, Slack, OAuth/SSO, RBAC, tenant isolation
+- **ML & deployment:** PyTorch, TensorFlow, scikit-learn, vLLM, Ray Serve, AWS, GCP, Docker, Kubernetes, Terraform, CI/CD, MLflow, Prometheus, Grafana
 
-[LinkedIn](https://linkedin.com/in/mamanthkondapalli)
+## Education
+
+- MEng in Computer Science — University of Cincinnati, May 2026
+- BTech in Computer Science — CVR College of Engineering, May 2024
