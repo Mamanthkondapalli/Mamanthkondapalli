@@ -8,9 +8,9 @@ I take machine learning, RAG, and tool-using agents from prototype to production
 
 ## Selected projects
 
-- [RAG Release Gate](https://github.com/Mamanthkondapalli/rag-release-gate) — A Python/GitHub Actions release check for retrieval, citation, and abstention regressions on labeled queries. [Try the Release Lab](https://mamanthkondapalli.github.io/#release-lab).
-- [RAG Document Chatbot](https://github.com/Mamanthkondapalli/rag-document-chatbot) — PDF and text question answering with LangChain, local Hugging Face embeddings, ChromaDB, GPT-4o-mini, and FastAPI.
-- [Skin Analysis App](https://github.com/Mamanthkondapalli/skin-analysis-app) — An Expo portfolio prototype with on-device computer vision in TypeScript, traceable rules-based recommendations, and a 59-test suite. Not a medical application.
+- [RAG Release Gate](https://github.com/Mamanthkondapalli/rag-release-gate) — Offline Python CI gate for retrieval, citation, and abstention regressions, with synthetic document-access policy checks and opt-in query-level audit. [Passing CI](https://github.com/Mamanthkondapalli/rag-release-gate/actions/runs/51813944348) · [Release Lab](https://mamanthkondapalli.github.io/#release-lab).
+- [RAG Document Chatbot](https://github.com/Mamanthkondapalli/rag-document-chatbot) — PDF/text QA with LangChain, ChromaDB, GPT-4o-mini, and FastAPI. Validates retrieved quotes and abstains on invalid evidence; exports stable document IDs to the Release Gate using synthetic fixtures and fake adapters. [Passing CI](https://github.com/Mamanthkondapalli/rag-document-chatbot/actions/runs/51803087628).
+- [Skin Analysis App](https://github.com/Mamanthkondapalli/skin-analysis-app) — Expo portfolio prototype with TypeScript on-device vision and traceable rules-based recommendations. 61 unit tests plus synthetic scan quality/recovery smoke checks; not native-camera or medical validation. [Passing CI](https://github.com/Mamanthkondapalli/skin-analysis-app/actions/runs/51832672831).
 
 **Additional projects:** [Predictive Healthcare Analytics](https://github.com/Mamanthkondapalli/healthcare-risk-platform) · [Inventory Forecasting and Optimization](https://github.com/Mamanthkondapalli/inventory-forecasting-optimization)
 
